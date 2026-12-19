@@ -1,0 +1,37 @@
+{
+  "generated_at": "2026-12-19T06:00:02Z",
+  "regions": {
+    "nae": {
+      "source_valid_at": "2026-12-18T15:15:12+00:00",
+      "prices": {
+        "Red stones": 14.8,
+        "Blue stones": 5.2,
+        "Leapstones": 71.0,
+        "Fusions": 135.0,
+        "Red juice (T4.5)": 780.0,
+        "Blue juice (T4.5)": 372.0,
+        "Red stones (T4)": 2.96,
+        "Blue stones (T4)": 1.04,
+        "Leapstones (T4)": 12.0,
+        "Shards": 0.128,
+        "T4 Fusions": 99.0
+      }
+    },
+    "euc": {
+      "source_valid_at": "2026-12-18T17:24:28+00:00",
+      "prices": {
+        "Red stones": 10.99,
+        "Blue stones": 4.55,
+        "Leapstones": 22.0,
+        "Fusions": 157.0,
+        "Red juice (T4.5)": 599.0,
+        "Blue juice (T4.5)": 352.0,
+        "Red stones (T4)": 2.48,
+        "Blue stones (T4)": 0.75,
+        "Leapstones (T4)": 5.0,
+        "Shards": 0.044,
+        "T4 Fusions": 122.0
+      }
+    }
+  }
+}
